@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: hello-devops
-          image: ghcr.io/aksh-study/hello-devops:8ff4a5e
+          image: ghcr.io/aksh-study/hello-devops:3d6edb2
           imagePullPolicy: Always
           ports:
             - containerPort: 80
